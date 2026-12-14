@@ -11,7 +11,13 @@
       "ja": "変換・外部情報・マッチング仮定の合成による個人特定経路を、有界関係モデルで検証。"
     },
     "target": "",
-    "note": "Published title follows the shared ABZ source record; DOI is not yet recorded."
+    "note": "Publication verified on Springer: 22 May 2026. DOI: 10.1007/978-3-032-26752-8_14. Full-text access may require a subscription or institutional access.",
+    "url": "https://link.springer.com/chapter/10.1007/978-3-032-26752-8_14",
+    "linkLabel": {
+      "en": "View paper · Springer",
+      "ko": "논문 보기 · Springer",
+      "ja": "論文を見る · Springer"
+    }
   },
   {
     "id": "iFS",
@@ -29,7 +35,7 @@
   },
   {
     "id": "SFPVV",
-    "title": "Diagnosing uncertainty interactions in neuroadaptive loops",
+    "title": "Diagnosing Interacting Uncertainty in a Neuroadaptive Loop",
     "status": "presentation",
     "axis": "Neuroadaptive",
     "venue": "SFPVV 2026",
@@ -39,7 +45,13 @@
       "ja": "推定と反応の不確実性、およびその相互作用を四つの検査で診断。"
     },
     "target": "",
-    "note": "Presentation acceptance reported by the author; proceedings publication and attendance are not confirmed."
+    "note": "Title and Seungil Yang verified in the official SFPVV 2026 Presentation Track acceptance list on 2026-12-14. Presentation-track papers are not included in the proceedings.",
+    "url": "https://sfpvv2026.github.io/accepted-papers.html",
+    "linkLabel": {
+      "en": "Official accepted presentations",
+      "ko": "공식 채택 발표 목록",
+      "ja": "公式の採択発表一覧"
+    }
   },
   {
     "id": "Governance",
