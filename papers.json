@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ABZ",
+    "title": "Relational Verification of Identity Disclosure Using Alloy",
+    "status": "published",
+    "axis": "Privacy",
+    "venue": "ABZ 2026 · Springer LNCS, pp. 229–247",
+    "summary": {
+      "ko": "변환·외부 정보·매칭 가정의 합성에서 개인특정 경로를 탐색하는 관계형 검증.",
+      "en": "Relational, bounded verification of identity-disclosure paths under explicit transformation and matching assumptions.",
+      "ja": "変換・外部情報・マッチング仮定の合成による個人特定経路を、有界関係モデルで検証。"
+    },
+    "target": "",
+    "note": "Published title follows the shared ABZ source record; DOI is not yet recorded."
+  },
+  {
+    "id": "iFS",
+    "title": "Question-driven utility verification",
+    "status": "submitted",
+    "axis": "Utility",
+    "venue": "iFS 2027",
+    "summary": {
+      "ko": "Req(Q)와 collapse witness로 요구 구별을 검증하고, 극대 프런티어와 출력 보존 가지치기를 분석.",
+      "en": "Required distinctions, collapse witnesses, maximal feasible frontiers, and output-preserving pruning.",
+      "ja": "Req(Q)と崩壊の証拠により必要な区別を検証し、極大フロンティアと出力を保存する枝刈りを分析。"
+    },
+    "target": "2026-12-22 · notification expected",
+    "note": "Submitted 2026-10-16, as reported by the author. Revised after ICFEM rejection. Working title shown."
+  },
+  {
+    "id": "SFPVV",
+    "title": "Diagnosing uncertainty interactions in neuroadaptive loops",
+    "status": "presentation",
+    "axis": "Neuroadaptive",
+    "venue": "SFPVV 2026",
+    "summary": {
+      "ko": "추정 불확실성과 반응 불확실성의 상호작용을 네 번의 검사로 진단.",
+      "en": "Four checks distinguish inference uncertainty, response uncertainty, and their interaction.",
+      "ja": "推定と反応の不確実性、およびその相互作用を四つの検査で診断。"
+    },
+    "target": "",
+    "note": "Presentation acceptance reported by the author; proceedings publication and attendance are not confirmed."
+  },
+  {
+    "id": "Governance",
+    "title": "Beyond Individual Verdicts: Assessing GDPR Requirements under Shared Uncertainty",
+    "status": "submitted",
+    "axis": "Governance",
+    "venue": "FormaliSE 2027",
+    "summary": {
+      "ko": "공유된 미확정 사실을 일관되게 보완하여 여러 GDPR 판정의 동시 가능성, 적용 시 충족 가능성, 판정을 바꾸는 증거를 분석합니다. 공유 완화와 적용성에 의해 차단되는 충족 경로를 진단합니다.",
+      "en": "Resolve shared uncertainty consistently to analyse compatible GDPR verdicts, satisfaction when applicable, and verdict-changing evidence. Sharing-relaxation and static masking diagnostics explain the restrictions.",
+      "ja": "共有された未確定事実を一貫して補完し、GDPR判定の両立可能性、適用時の充足可能性、判定を変える証拠を分析。共有の緩和と適用性による充足経路の遮断を診断します。"
+    },
+    "target": "",
+    "note": "Submission and ongoing review confirmed by the author on 2026-12-14. Content follows the supplied submitted manuscript. Its evaluation reports 2,273 synthetic scenarios; legal compliance and reviewer benefits remain unvalidated."
+  }
+]
